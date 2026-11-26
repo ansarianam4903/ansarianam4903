@@ -7,13 +7,13 @@ Welcome to my GitHub profile!
 - 🎯 Goal: Become a skilled software developer.
 - 📚 Interested in learning new technologies.
 
-## Skills
+# Skills
 - Python (Learning)
 
 ## My Projects
 - Python Calculator App
 
-## Goals
+# Goals
 - Improve my programming skills.
 - Build real-world projects.
 - Contribute to open-source projects.        
