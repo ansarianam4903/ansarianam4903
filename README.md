@@ -1,5 +1,4 @@
 # Hi, I'm Anam Ansari 👋
-##ansarianam4903
 
 Welcome to my GitHub profile!
 
